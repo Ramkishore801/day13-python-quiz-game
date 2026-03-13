@@ -1,2 +1,17 @@
-# day13-python-quiz-game
-Day 13 of my Python learning journey: A simple quiz game with three questions using user input, conditions, and score tracking.
+# Day 13 - Python Quiz Game
+
+This is a simple quiz game built while learning Python.
+
+## Features
+- Takes user input
+- Uses if-else conditions
+- Tracks score
+- Contains 3 quiz questions
+
+## Concepts Practiced
+- input()
+- if / else
+- variables
+- string methods like lower()
+
+Part of my daily Python learning journey.
